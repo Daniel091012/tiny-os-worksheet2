@@ -1,0 +1,7 @@
+*.o
+kernel.elf
+os.iso
+logQ.txt
+iso/boot/kernel.elf
+iso/boot/grub/stage2_eltorito
+*.pptx
